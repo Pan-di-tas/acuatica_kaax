@@ -1,0 +1,512 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: helvetica;
+  color: #333333;
+  background-color: #ffffff;
+}
+
+.ancho {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.centro {
+  text-align: center;
+}
+
+.txt_rojo {
+  color: #e54848;
+}
+
+/* Cabecera y menu */
+.cont_header {
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 3px #eaf6fc solid;
+  padding: 15px 0;
+}
+
+.logo_header,
+.menu_header {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.logo_header {
+  width: 310px;
+}
+
+.logo_header a {
+  text-decoration: none;
+  color: #0d3b66;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo_header img {
+  width: 48px;
+  height: auto;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.menu_header {
+  width: 870px;
+  text-align: right;
+}
+
+.menu_header a {
+  display: inline-block;
+  text-decoration: none;
+  color: #0d3b66;
+  font-size: 15px;
+  font-weight: bold;
+  margin-left: 22px;
+}
+
+.menu_header a:hover {
+  color: #35a7e0;
+  border-bottom: 3px #35a7e0 solid;
+}
+
+.menu_header .btn_nav_rojo {
+  background-color: #e54848;
+  color: #ffffff;
+  padding: 10px 22px;
+  border-radius: 20px;
+}
+
+.menu_header .btn_nav_rojo:hover {
+  background-color: #0d3b66;
+  color: #ffffff;
+  border: none;
+}
+
+/* Banner principal */
+.cont_banner {
+  width: 100%;
+  background-color: #35a7e0;
+  color: #ffffff;
+  padding: 95px 0;
+}
+
+.cont_banner h1 {
+  font-size: 56px;
+  margin-bottom: 12px;
+}
+
+.slogan {
+  font-size: 26px;
+  font-family: cursive;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.sub_banner {
+  font-size: 17px;
+  line-height: 26px;
+  margin-bottom: 35px;
+}
+
+.cont_btn_banner a {
+  display: inline-block;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+  padding: 14px 32px;
+  border-radius: 25px;
+  margin: 0 10px;
+}
+
+.btn_rojo {
+  background-color: #e54848;
+  color: #ffffff;
+}
+
+.btn_rojo:hover {
+  background-color: #0d3b66;
+}
+
+.btn_borde {
+  border: 2px #ffffff solid;
+  color: #ffffff;
+}
+
+.btn_borde:hover {
+  background-color: #ffffff;
+  color: #0d3b66;
+}
+
+/* Fondos y titulos de secciones */
+.seccion_blanca {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 65px 0;
+}
+
+.seccion_celeste {
+  width: 100%;
+  background-color: #eaf6fc;
+  padding: 65px 0;
+}
+
+.titulo_seccion {
+  color: #0d3b66;
+  font-size: 32px;
+}
+
+.linea_roja {
+  width: 180px;
+  height: 4px;
+  background-color: #e54848;
+  border: 0;
+  margin-top: 8px;
+  margin-bottom: 22px;
+}
+
+.texto_intro {
+  font-size: 16px;
+  line-height: 26px;
+  max-width: 850px;
+  margin-bottom: 35px;
+}
+
+/* Quienes somos */
+.fila_tarjetas {
+  text-align: left;
+}
+
+.tarjeta_4 {
+  display: inline-block;
+  vertical-align: top;
+  width: 275px;
+  height: 220px;
+  background-color: #ffffff;
+  border: 1px #d5eaf5 solid;
+  border-bottom: 4px #35a7e0 solid;
+  border-radius: 12px;
+  padding: 25px 20px;
+  margin: 0 8px;
+  text-align: center;
+}
+
+.tarjeta_4 h3 {
+  color: #0d3b66;
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.tarjeta_4 p {
+  font-size: 14px;
+  line-height: 22px;
+}
+
+/* Nuestros valores */
+.col_valores,
+.col_logo_valores {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.col_valores {
+  width: 720px;
+}
+
+.col_logo_valores {
+  width: 450px;
+}
+
+.col_logo_valores img {
+  width: 280px;
+}
+
+.item_valor {
+  background-color: #ffffff;
+  border-left: 5px #35a7e0 solid;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 14px;
+  font-size: 15px;
+}
+
+.item_valor b {
+  color: #0d3b66;
+}
+
+.item_valor:hover {
+  border-left: 5px #e54848 solid;
+  margin-left: 10px;
+}
+
+/* Nuestro equipo en accion (Galeria y video) */
+.fila_fotos {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.caja_foto {
+  display: inline-block;
+  vertical-align: top;
+  width: 275px;
+  margin: 0 8px;
+  background-color: #0d3b66;
+  border-radius: 10px;
+  color: #ffffff;
+}
+
+.caja_foto:hover {
+  width: 25%;
+  margin: auto;
+}
+
+.caja_foto img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  display: block;
+  border-radius: 5px;
+}
+
+.caja_foto p {
+  padding: 12px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.subtitulo_azul {
+  color: #0d3b66;
+  font-size: 22px;
+  margin-bottom: 18px;
+}
+
+.video_escuela {
+  width: 760px;
+  border-radius: 12px;
+  border: 3px #35a7e0 solid;
+  height: 400px;
+}
+
+/* Niveles, horarios y mensualidades (Tabla) */
+.tabla_publica {
+  width: 100%;
+  background-color: #ffffff;
+  margin-top: 15px;
+  border: 3px #0d3b66 solid;
+}
+
+.tabla_publica th {
+  background-color: #0d3b66;
+  color: #ffffff;
+  padding: 14px;
+  font-size: 15px;
+}
+
+.tabla_publica td {
+  padding: 13px;
+  text-align: center;
+  border: 1px #cbe4f2 solid;
+  font-size: 14px;
+}
+
+/* Requisitos de inscripcion */
+.tarjeta_2 {
+  display: inline-block;
+  vertical-align: top;
+  width: 560px;
+  height: 210px;
+  background-color: #ffffff;
+  border: 1px #d5eaf5 solid;
+  border-bottom: 4px #35a7e0 solid;
+  border-radius: 12px;
+  padding: 28px 32px;
+  margin: 0 12px;
+  text-align: left;
+}
+
+.tarjeta_2 h3 {
+  color: #0d3b66;
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+
+.tarjeta_2 ul {
+  margin-left: 20px;
+}
+
+.tarjeta_2 li {
+  font-size: 15px;
+  line-height: 28px;
+}
+
+/* Donde estamos (Mapa) */
+.cont_mapa {
+  border: 3px #35a7e0 solid;
+  border-radius: 12px;
+  background-color: #ffffff;
+  width: 100%;
+}
+
+.cont_mapa iframe {
+  height: 380px;
+  width: 100%;
+  border-radius: 9px;
+}
+
+/* Solicitud de inscripcion */
+.caja_formulario {
+  width: 820px;
+  margin: auto;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 35px 40px;
+  border: 1px #d5eaf5 solid;
+}
+
+.sub_form {
+  color: #0d3b66;
+  font-size: 20px;
+  margin-top: 15px;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px #eaf6fc solid;
+}
+
+.etiqueta_form {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  color: #0d3b66;
+  margin-top: 14px;
+  margin-bottom: 6px;
+}
+
+.campo_texto {
+  width: 100%;
+  height: 44px;
+  padding: 10px 14px;
+  border: 1px #b5d8ec solid;
+  background-color: #f4fafe;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: helvetica;
+}
+
+.campo_textarea {
+  width: 100%;
+  height: 110px;
+  padding: 12px 14px;
+  border: 1px #b5d8ec solid;
+  background-color: #f4fafe;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: helvetica;
+}
+
+.campo_file {
+  width: 100%;
+  padding: 10px;
+  background-color: #f4fafe;
+  border: 1px #b5d8ec solid;
+  border-radius: 8px;
+}
+
+.fila_dos_campos {
+  width: 100%;
+}
+
+.mitad_campo {
+  display: inline-block;
+  vertical-align: top;
+  width: 48%;
+  margin-right: 1%;
+}
+
+.cont_radios {
+  padding-top: 10px;
+}
+
+.cont_radios input {
+  margin-right: 5px;
+}
+
+.cont_radios label {
+  margin-right: 20px;
+  font-size: 15px;
+}
+
+.btn_enviar_form {
+  width: 100%;
+  background-color: #e54848;
+  color: #ffffff;
+  border: 0;
+  border-radius: 25px;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 24px;
+}
+
+.btn_enviar_form:hover {
+  background-color: #0d3b66;
+}
+
+/* Contactanos */
+.col_datos_contacto,
+.col_form_contacto {
+  display: inline-block;
+  vertical-align: top;
+}
+
+.col_datos_contacto {
+  width: 480px;
+  padding-top: 20px;
+}
+
+.nada {
+  color: black;
+  font-weight: 500;
+}
+
+.dato_linea {
+  font-size: 16px;
+  margin-bottom: 18px;
+  color: #0d3b66;
+  text-decoration: none;
+}
+
+.slogan_chico {
+  font-size: 18px;
+  font-family: cursive;
+  font-weight: bold;
+  color: #35a7e0;
+  margin-top: 25px;
+}
+
+.col_form_contacto {
+  width: 680px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 30px 35px;
+  border: 1px #d5eaf5 solid;
+}
+
+/* Pie de pagina */
+.cont_pie {
+  width: 100%;
+  background-color: #0d3b66;
+  color: #ffffff;
+  padding: 32px 0;
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.pie_alumno {
+  color: #eaf6fc;
+  font-weight: bold;
+  margin-top: 4px;
+}

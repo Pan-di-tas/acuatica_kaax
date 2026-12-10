@@ -1,0 +1,36 @@
+<?php
+require "base_datos/seguridad.php";
+?>
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscripciones | Acuática KAAX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <?php 
+  include "componentes/banner.php"; 
+  ?>
+
+  <div class="cont_principal">
+    <?php 
+    include "componentes/menu.php"; 
+    ?>
+
+    <div class="cont_contenido1">
+      <h2>Solicitudes de Inscripción</h2>
+      <hr class="linea">
+
+      <div class="btn">
+        <a href="ver_inscripciones.php">Ver inscripciones</a>
+        <a href="agregar_inscripcion.php">Agregar inscripción</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
