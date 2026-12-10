@@ -42,7 +42,9 @@ require "base_datos/seguridad.php";
       <table class="tabladatos1">
         <tr>
           <th>ID</th>
-          <th>Tutor y Contacto</th>
+          <th>Tutor</th>
+          <th>Telefono</th>
+          <th>Direccion</th>
           <th>Estudiante</th>
           <th>Nivel</th>
           <th>Alergias</th>
@@ -55,11 +57,9 @@ require "base_datos/seguridad.php";
         ?>
         <tr>
           <td><?php echo $fila['id_inscripcion']; ?></td>
-          <td class="celda_izq">
-            <?php echo $fila['nombre_tutor']; ?><br>
-            Tel: <?php echo $fila['telefono']; ?><br>
-            Dir: <?php echo $fila['direccion']; ?>
-          </td>
+          <td class="celda_izq"><?php echo $fila['nombre_tutor']; ?></td>
+          <td class="celda izq"><?php echo $fila['telefono']; ?></td>
+          <td class="celda izq"><?php echo $fila['direccion']; ?></td>
           <td class="celda_izq">
             <?php echo $fila['nombre_estudiante']; ?><br>
             Sexo: <?php echo $fila['sexo']; ?><br>
