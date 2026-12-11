@@ -495,6 +495,28 @@ body {
   border: 1px #d5eaf5 solid;
 }
 
+/* Promociones */
+.tarjeta_2 p {
+  font-size: 15px;
+  line-height: 24px;
+  margin-bottom: 18px;
+}
+
+.btn_promo {
+  display: inline-block;
+  background-color: #e54848;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 10px 22px;
+  border-radius: 20px;
+}
+
+.btn_promo:hover {
+  background-color: #0d3b66;
+}
+
 /* Pie de pagina */
 .cont_pie {
   width: 100%;
