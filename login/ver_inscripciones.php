@@ -31,7 +31,7 @@ require "base_datos/seguridad.php";
       <?php
       require "base_datos/conexion.php";
 
-      $datos = "SELECT * FROM inscripciones ORDER BY id_inscripcion ASC";
+      $datos = "SELECT * FROM inscripciones ORDER BY id_inscripcion DESC";
       $resultado = mysqli_query($conectar, $datos);
 
       if (mysqli_num_rows($resultado) == 0) {

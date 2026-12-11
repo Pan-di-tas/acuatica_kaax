@@ -296,11 +296,11 @@ body {
   width: 100%;
   background-color: #ffffff;
   margin-top: 15px;
-  border: 3px #0d3b66 solid;
+  border: 3px #e54848 solid;
 }
 
 .tabla_publica th {
-  background-color: #0d3b66;
+  background-color: #e54848;
   color: #ffffff;
   padding: 14px;
   font-size: 15px;
