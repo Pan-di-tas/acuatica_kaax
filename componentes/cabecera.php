@@ -12,6 +12,7 @@
       <a href="index.php#nosotros">Nosotros</a>
       <a href="index.php#horarios">Horarios</a>
       <a href="index.php#ubicacion">Ubicación</a>
+      <a href="Promociones.php">Promociones</a>
       <a href="contacto.php">Contacto</a>
       <a href="login/index.php">Panel</a>
       <a href="inscripcion.php" class="btn_nav_rojo">Inscríbete</a>

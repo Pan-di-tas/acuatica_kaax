@@ -98,15 +98,15 @@ require "base_datos/seguridad.php";
         return 0;
       }
 
-      if ($("#nombre_estudiante").val().trim() == "") {
-        alert("Escribe el nombre del estudiante");
-        $("#nombre_estudiante").focus();
-        return 0;
-      }
-
       if ($("#nivel_curso").val() == "") {
         alert("Selecciona el nivel del curso");
         $("#nivel_curso").focus();
+        return 0;
+      }
+
+      if ($("#nombre_estudiante").val().trim() == "") {
+        alert("Escribe el nombre del estudiante");
+        $("#nombre_estudiante").focus();
         return 0;
       }
 

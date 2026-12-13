@@ -296,11 +296,11 @@ body {
   width: 100%;
   background-color: #ffffff;
   margin-top: 15px;
-  border: 3px #0d3b66 solid;
+  border: 3px #e54848 solid;
 }
 
 .tabla_publica th {
-  background-color: #0d3b66;
+  background-color: #e54848;
   color: #ffffff;
   padding: 14px;
   font-size: 15px;
@@ -493,6 +493,28 @@ body {
   border-radius: 12px;
   padding: 30px 35px;
   border: 1px #d5eaf5 solid;
+}
+
+/* Promociones */
+.tarjeta_2 p {
+  font-size: 15px;
+  line-height: 24px;
+  margin-bottom: 18px;
+}
+
+.btn_promo {
+  display: inline-block;
+  background-color: #e54848;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 10px 22px;
+  border-radius: 20px;
+}
+
+.btn_promo:hover {
+  background-color: #0d3b66;
 }
 
 /* Pie de pagina */
